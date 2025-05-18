@@ -1,0 +1,1 @@
+<iframe src="https://scribehow.com/embed/Adding_Products_and_Providers_in_Spanish_Interface__gsakovxJR8aqV4BOT9wGPg?as=video" width="100%" height="100%" allow="fullscreen" style="aspect-ratio: 16 / 12; min-height: 480px; border: 0"></iframe>
